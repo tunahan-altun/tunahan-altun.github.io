@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tunahan Altun ile proje, iş birliği veya sorularınız için iletişime geçin.">
+    <meta name="author" content="Tunahan Altun">
+    <meta name="theme-color" content="#0b1315">
+    <meta property="og:title" content="İletişim | Tunahan Altun">
+    <meta property="og:description" content="Proje, iş birliği veya sorularınız için iletişim formu.">
+    <meta property="og:type" content="website">
+    <title>İletişim | Tunahan Altun</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1315'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2314b8a6' font-family='sans-serif' font-weight='bold' font-size='28'%3ETA%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button type="button" id="dilAnahtar" class="dil-anahtar" aria-label="Dil değiştir">
+        <span class="dil-kaydirici"></span>
+        <span class="dil-etiket" data-dil="tr">TR</span>
+        <span class="dil-etiket" data-dil="en">EN</span>
+    </button>
+
+    <nav class="navbar">
+        <a href="index.html" data-i18n="nav_ana">Ana Sayfa</a>
+        <a href="iletisim.html" class="aktif" data-i18n="nav_iletisim">İletişim</a>
+    </nav>
+
+    <header>
+        <h1 data-i18n="iletisim_sayfa_baslik">Bana Ulaş</h1>
+        <p data-i18n="iletisim_sayfa_alt">Proje, iş birliği veya soru için aşağıdaki formu doldurabilirsin.</p>
+        <button type="button" id="temaButonu">☀️ Açık Moda Geç</button>
+    </header>
+
+    <main>
+        <section>
+            <h2 data-i18n="form_baslik">Mesaj Gönder</h2>
+            <form id="iletisimFormu" action="https://formspree.io/f/SENIN_KODUN" method="POST">
+                <div class="form-grup">
+                    <label for="ad" data-i18n="form_ad">Adın Soyadın</label>
+                    <input type="text" id="ad" name="ad" placeholder="Örn: Ahmet Yılmaz" data-i18n-placeholder="form_ad_ph" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="eposta" data-i18n="form_eposta">E-posta Adresin</label>
+                    <input type="email" id="eposta" name="email" placeholder="ornek@mail.com" data-i18n-placeholder="form_eposta_ph" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="mesaj" data-i18n="form_mesaj">Mesajın</label>
+                    <textarea id="mesaj" name="mesaj" rows="5" placeholder="Merhaba Tunahan..." data-i18n-placeholder="form_mesaj_ph" required></textarea>
+                </div>
+
+                <button type="submit" data-i18n="form_gonder">Mesajı Gönder</button>
+                <p id="formDurum"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tunahan Altun</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

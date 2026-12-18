@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tunahan Altun — Bilgisayar Mühendisliği öğrencisi. Saf HTML, CSS ve JavaScript ile geliştirilen kişisel portfolyo ve yazılım projeleri.">
+    <meta name="author" content="Tunahan Altun">
+    <meta name="theme-color" content="#0b1315">
+    <meta property="og:title" content="Tunahan Altun | Kişisel Web Sitesi">
+    <meta property="og:description" content="Bilgisayar Mühendisliği öğrencisi — yazılım projeleri, canlı GitHub repoları ve interaktif terminal.">
+    <meta property="og:type" content="website">
+    <title>Tunahan Altun | Kişisel Web Sitesi</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1315'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2314b8a6' font-family='sans-serif' font-weight='bold' font-size='28'%3ETA%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button type="button" id="dilAnahtar" class="dil-anahtar" aria-label="Dil değiştir">
+        <span class="dil-kaydirici"></span>
+        <span class="dil-etiket" data-dil="tr">TR</span>
+        <span class="dil-etiket" data-dil="en">EN</span>
+    </button>
+
+    <nav class="navbar">
+        <a href="index.html" class="aktif" data-i18n="nav_ana">Ana Sayfa</a>
+        <a href="iletisim.html" data-i18n="nav_iletisim">İletişim</a>
+    </nav>
+
+    <header>
+        <h1 data-i18n="ana_baslik">Merhaba, ben Tunahan</h1>
+        <p data-i18n="ana_alt_baslik">Bilgisayar Mühendisliği Öğrencisi</p>
+        <button type="button" id="temaButonu">☀️ Açık Moda Geç</button>
+    </header>
+
+    <main>
+        <section id="su-an" class="durum-karti">
+            <div class="durum-baslik">
+                <span class="canli-nokta"></span>
+                <h2 data-i18n="suan_baslik">Şu An Neler Yapıyorum?</h2>
+            </div>
+            <p data-i18n="suan_metin">Kendi kişisel web sitemi saf HTML, CSS ve JavaScript ile adım adım geliştiriyor; yazılım ve sistem mantığı üzerine çalışıyorum.</p>
+
+           
+
+        </section>
+
+        <section id="hakkimda">
+            <h2 data-i18n="hakkimda_baslik">Hakkımda</h2>
+            <p data-i18n="hakkimda_metin">Yazılım geliştirme ve web teknolojileri üzerine çalışıyorum. Bu kişisel web sitesini adım adım kendim kodluyorum.</p>
+        </section>
+
+        <section id="projeler" class="bento-genis">
+            <div class="proje-ust">
+                <h2 data-i18n="projeler_baslik">Projelerim</h2>
+                <span id="githubDurum" class="github-durum">GitHub</span>
+            </div>
+            <div id="projeListesi" class="proje-grid"></div>
+        </section>
+        <section id="terminal-bolumu" class="bento-tam">
+            <div class="terminal-ust-bar">
+                <h2 data-i18n="terminal_baslik">İnteraktif Terminal</h2>
+                <div class="terminal-hizli-komutlar">
+                    <button type="button" class="komut-ipucu" data-komut="help">help</button>
+                    <button type="button" class="komut-ipucu" data-komut="whoami">whoami</button>
+                    <button type="button" class="komut-ipucu" data-komut="skills">skills</button>
+                    <button type="button" class="komut-ipucu" data-komut="theme">theme</button>
+                    <button type="button" class="komut-ipucu" data-komut="sudo">sudo</button>
+                    <button type="button" class="komut-ipucu" data-komut="clear">clear</button>
+                </div>
+            </div>
+
+            <div class="terminal-pencere" id="terminalPencere">
+                <div class="terminal-baslik-cubugu">
+                    <div class="terminal-noktalar">
+                        <span class="nokta kirmizi"></span>
+                        <span class="nokta sari"></span>
+                        <span class="nokta yesil"></span>
+                    </div>
+                    <span class="terminal-yol">tunahan@portfolio: ~</span>
+                </div>
+
+                <div class="terminal-cikti" id="terminalCikti" aria-live="polite"></div>
+
+                <div class="terminal-girdi-satiri">
+                    <span class="terminal-istem">tunahan@web:~$</span>
+                    <input type="text" id="terminalGirdi" autocomplete="off" spellcheck="false" aria-label="Terminal komutu">
+                </div>
+            </div>
+        </section>
+
+        <section id="iletisim">
+            <h2 data-i18n="iletisim_baslik">İletişim</h2>
+            <div class="sosyal-linkler">
+                <a href="https://github.com/tunahan-altun" target="_blank" rel="noopener noreferrer" class="link-buton">
+                    GitHub
+                </a>
+                <a href="https://linkedin.com/in/tunahan-altun-5a689a39b/" target="_blank" rel="noopener noreferrer" class="link-buton">
+                    LinkedIn
+                </a>
+                <a href="mailto:taltum16@gmail.com?subject=Web%20Siten%20Hakkinda" class="link-buton">
+                    Gmail
+                </a>
+                <button type="button" id="epostaKopyala" class="link-buton" data-eposta="taltum16@gmail.com" data-i18n="eposta_kopyala">
+                    E-postayı Kopyala
+                </button>
+              
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tunahan Altun</p>
+    </footer>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
